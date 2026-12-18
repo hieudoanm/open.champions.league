@@ -1,0 +1,98 @@
+@import 'tailwindcss';
+
+@plugin 'daisyui' {
+  themes:
+    ucl-light --default,
+    ucl-dark;
+}
+
+@plugin 'daisyui/theme' {
+  name: 'ucl-light';
+  default: true;
+  prefersdark: false;
+  color-scheme: 'light';
+  --color-base-100: oklch(1 0 0);
+  --color-base-200: oklch(0.97 0 0);
+  --color-base-300: oklch(0.91 0 0);
+  --color-base-content: oklch(0.15 0 0);
+  --color-primary: oklch(0.15 0 0);
+  --color-primary-content: oklch(0.98 0 0);
+  --color-secondary: oklch(0.4 0 0);
+  --color-secondary-content: oklch(0.98 0 0);
+  --color-accent: oklch(0.15 0 0);
+  --color-accent-content: oklch(0.98 0 0);
+  --color-neutral: oklch(0.4 0 0);
+  --color-neutral-content: oklch(0.98 0 0);
+  --color-info: oklch(0.4 0 0);
+  --color-info-content: oklch(0.98 0 0);
+  --color-success: oklch(0.35 0 0);
+  --color-success-content: oklch(0.98 0 0);
+  --color-warning: oklch(0.35 0 0);
+  --color-warning-content: oklch(0.98 0 0);
+  --color-error: oklch(0.5 0.2 27);
+  --color-error-content: oklch(0.98 0 0);
+  --radius-selector: 9999px;
+  --radius-field: 0.25rem;
+  --radius-box: 0.75rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+@plugin 'daisyui/theme' {
+  name: 'ucl-dark';
+  default: false;
+  prefersdark: true;
+  color-scheme: 'dark';
+  --color-base-100: oklch(0.14 0 0);
+  --color-base-200: oklch(0.2 0 0);
+  --color-base-300: oklch(0.28 0 0);
+  --color-base-content: oklch(0.95 0 0);
+  --color-primary: oklch(0.95 0 0);
+  --color-primary-content: oklch(0.14 0 0);
+  --color-secondary: oklch(0.7 0 0);
+  --color-secondary-content: oklch(0.14 0 0);
+  --color-accent: oklch(0.95 0 0);
+  --color-accent-content: oklch(0.14 0 0);
+  --color-neutral: oklch(0.3 0 0);
+  --color-neutral-content: oklch(0.95 0 0);
+  --color-info: oklch(0.75 0 0);
+  --color-info-content: oklch(0.14 0 0);
+  --color-success: oklch(0.75 0 0);
+  --color-success-content: oklch(0.14 0 0);
+  --color-warning: oklch(0.75 0 0);
+  --color-warning-content: oklch(0.14 0 0);
+  --color-error: oklch(0.65 0.2 27);
+  --color-error-content: oklch(0.98 0 0);
+  --radius-selector: 9999px;
+  --radius-field: 0.25rem;
+  --radius-box: 0.75rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+/* theme toggle icons: moon shows in light mode, sun in dark mode */
+[data-theme='ucl-dark'] .theme-icon-moon,
+[data-theme='ucl-light'] .theme-icon-sun {
+  display: none;
+}
+
+body {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+main {
+  flex: 1;
+}
+
+.btn {
+  border-radius: 9999px;
+}

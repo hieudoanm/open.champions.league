@@ -1,0 +1,290 @@
+[
+  {
+    "id": "arsenal",
+    "name": "Arsenal",
+    "association": "England",
+    "associationRank": 1,
+    "league": "English Premier League",
+    "clubRank": 3,
+    "rating": 98.6518717471
+  },
+  {
+    "id": "manchester-city",
+    "name": "Manchester City",
+    "association": "England",
+    "associationRank": 1,
+    "league": "English Premier League",
+    "clubRank": 6,
+    "rating": 96.536854919
+  },
+  {
+    "id": "liverpool",
+    "name": "Liverpool",
+    "association": "England",
+    "associationRank": 1,
+    "league": "English Premier League",
+    "clubRank": 8,
+    "rating": 94.9474148575
+  },
+  {
+    "id": "brighton-hove-albion",
+    "name": "Brighton & Hove Albion",
+    "association": "England",
+    "associationRank": 1,
+    "league": "English Premier League",
+    "clubRank": 9,
+    "rating": 94.60698243
+  },
+  {
+    "id": "barcelona",
+    "name": "Barcelona",
+    "association": "Spain",
+    "associationRank": 2,
+    "league": "Spanish La Liga",
+    "clubRank": 1,
+    "rating": 100
+  },
+  {
+    "id": "real-madrid",
+    "name": "Real Madrid",
+    "association": "Spain",
+    "associationRank": 2,
+    "league": "Spanish La Liga",
+    "clubRank": 4,
+    "rating": 98.5719354095
+  },
+  {
+    "id": "atletico-de-madrid",
+    "name": "Atlético de Madrid",
+    "association": "Spain",
+    "associationRank": 2,
+    "league": "Spanish La Liga",
+    "clubRank": 12,
+    "rating": 93.4983761694
+  },
+  {
+    "id": "villarreal",
+    "name": "Villarreal",
+    "association": "Spain",
+    "associationRank": 2,
+    "league": "Spanish La Liga",
+    "clubRank": 33,
+    "rating": 90.8241940072
+  },
+  {
+    "id": "bayern-munchen",
+    "name": "Bayern München",
+    "association": "Germany",
+    "associationRank": 3,
+    "league": "German Bundesliga",
+    "clubRank": 5,
+    "rating": 97.4962533277
+  },
+  {
+    "id": "borussia-dortmund",
+    "name": "Borussia Dortmund",
+    "association": "Germany",
+    "associationRank": 3,
+    "league": "German Bundesliga",
+    "clubRank": 11,
+    "rating": 93.5235526836
+  },
+  {
+    "id": "bayer-04-leverkusen",
+    "name": "Bayer 04 Leverkusen",
+    "association": "Germany",
+    "associationRank": 3,
+    "league": "German Bundesliga",
+    "clubRank": 15,
+    "rating": 93.2140759495
+  },
+  {
+    "id": "freiburg",
+    "name": "Freiburg",
+    "association": "Germany",
+    "associationRank": 3,
+    "league": "German Bundesliga",
+    "clubRank": 32,
+    "rating": 91.052389695
+  },
+  {
+    "id": "internazionale",
+    "name": "Internazionale",
+    "association": "Italy",
+    "associationRank": 4,
+    "league": "Italian Serie A",
+    "clubRank": 7,
+    "rating": 95.191704682
+  },
+  {
+    "id": "como",
+    "name": "Como",
+    "association": "Italy",
+    "associationRank": 4,
+    "league": "Italian Serie A",
+    "clubRank": 14,
+    "rating": 93.2605870271
+  },
+  {
+    "id": "roma",
+    "name": "Roma",
+    "association": "Italy",
+    "associationRank": 4,
+    "league": "Italian Serie A",
+    "clubRank": 16,
+    "rating": 93.1535754411
+  },
+  {
+    "id": "paris-saint-germain",
+    "name": "Paris Saint-Germain",
+    "association": "France",
+    "associationRank": 5,
+    "league": "French Ligue 1",
+    "clubRank": 2,
+    "rating": 98.7991724692
+  },
+  {
+    "id": "monaco",
+    "name": "Monaco",
+    "association": "France",
+    "associationRank": 5,
+    "league": "French Ligue 1",
+    "clubRank": 45,
+    "rating": 89.9024697773
+  },
+  {
+    "id": "lens",
+    "name": "Lens",
+    "association": "France",
+    "associationRank": 5,
+    "league": "French Ligue 1",
+    "clubRank": 52,
+    "rating": 88.9821869496
+  },
+  {
+    "id": "union-saint-gilloise",
+    "name": "Union Saint-Gilloise",
+    "association": "Belgium",
+    "associationRank": 6,
+    "league": "Belgian Jupiler Pro League",
+    "clubRank": 19,
+    "rating": 92.8618959674
+  },
+  {
+    "id": "club-brugge",
+    "name": "Club Brugge",
+    "association": "Belgium",
+    "associationRank": 6,
+    "league": "Belgian Jupiler Pro League",
+    "clubRank": 28,
+    "rating": 91.4012968936
+  },
+  {
+    "id": "anderlecht",
+    "name": "Anderlecht",
+    "association": "Belgium",
+    "associationRank": 6,
+    "league": "Belgian Jupiler Pro League",
+    "clubRank": 81,
+    "rating": 87.1266618909
+  },
+  {
+    "id": "benfica",
+    "name": "Benfica",
+    "association": "Portugal",
+    "associationRank": 7,
+    "league": "Portuguese Primeira Liga",
+    "clubRank": 17,
+    "rating": 93.0906255699
+  },
+  {
+    "id": "porto",
+    "name": "Porto",
+    "association": "Portugal",
+    "associationRank": 7,
+    "league": "Portuguese Primeira Liga",
+    "clubRank": 22,
+    "rating": 92.4316664323
+  },
+  {
+    "id": "galatasaray",
+    "name": "Galatasaray",
+    "association": "Türkiye",
+    "associationRank": 8,
+    "league": "Turkish Super Lig",
+    "clubRank": 46,
+    "rating": 89.8625552616
+  },
+  {
+    "id": "fenerbahce",
+    "name": "Fenerbahçe",
+    "association": "Türkiye",
+    "associationRank": 8,
+    "league": "Turkish Super Lig",
+    "clubRank": 48,
+    "rating": 89.4759845859
+  },
+  {
+    "id": "midtjylland",
+    "name": "Midtjylland",
+    "association": "Denmark",
+    "associationRank": 9,
+    "league": "Danish Superligaen",
+    "clubRank": 82,
+    "rating": 87.1035297779
+  },
+  {
+    "id": "k-benhavn",
+    "name": "København",
+    "association": "Denmark",
+    "associationRank": 9,
+    "league": "Danish Superligaen",
+    "clubRank": 120,
+    "rating": 85.5223547762
+  },
+  {
+    "id": "psv",
+    "name": "PSV",
+    "association": "Netherlands",
+    "associationRank": 10,
+    "league": "Dutch Eredivisie",
+    "clubRank": 39,
+    "rating": 90.1661010834
+  },
+  {
+    "id": "lech-poznan",
+    "name": "Lech Poznań",
+    "association": "Poland",
+    "associationRank": 11,
+    "league": "Polish Ekstraklasa",
+    "clubRank": 115,
+    "rating": 85.6745536447
+  },
+  {
+    "id": "slavia-praha",
+    "name": "Slavia Praha",
+    "association": "Czechia",
+    "associationRank": 12,
+    "league": "Czech First League",
+    "clubRank": 41,
+    "rating": 90.0414657966
+  },
+  {
+    "id": "bod-glimt",
+    "name": "Bodø / Glimt",
+    "association": "Norway",
+    "associationRank": 13,
+    "league": "Norwegian Eliteserien",
+    "clubRank": 36,
+    "rating": 90.6789369715
+  },
+  {
+    "id": "lugano",
+    "name": "Lugano",
+    "association": "Switzerland",
+    "associationRank": 16,
+    "league": "Brack Super League",
+    "clubRank": 138,
+    "rating": 85.0299269234
+  }
+]

@@ -1,0 +1,33 @@
+association,association_rank,league,club,club_rank,rating
+England,1,English Premier League,Arsenal,3,98.6518717471
+England,1,English Premier League,Manchester City,6,96.536854919
+England,1,English Premier League,Liverpool,8,94.9474148575
+England,1,English Premier League,Brighton & Hove Albion,9,94.60698243
+Spain,2,Spanish La Liga,Barcelona,1,100
+Spain,2,Spanish La Liga,Real Madrid,4,98.5719354095
+Spain,2,Spanish La Liga,Atlético de Madrid,12,93.4983761694
+Spain,2,Spanish La Liga,Villarreal,33,90.8241940072
+Germany,3,German Bundesliga,Bayern München,5,97.4962533277
+Germany,3,German Bundesliga,Borussia Dortmund,11,93.5235526836
+Germany,3,German Bundesliga,Bayer 04 Leverkusen,15,93.2140759495
+Germany,3,German Bundesliga,Freiburg,32,91.052389695
+Italy,4,Italian Serie A,Internazionale,7,95.191704682
+Italy,4,Italian Serie A,Como,14,93.2605870271
+Italy,4,Italian Serie A,Roma,16,93.1535754411
+France,5,French Ligue 1,Paris Saint-Germain,2,98.7991724692
+France,5,French Ligue 1,Monaco,45,89.9024697773
+France,5,French Ligue 1,Lens,52,88.9821869496
+Belgium,6,Belgian Jupiler Pro League,Union Saint-Gilloise,19,92.8618959674
+Belgium,6,Belgian Jupiler Pro League,Club Brugge,28,91.4012968936
+Belgium,6,Belgian Jupiler Pro League,Anderlecht,81,87.1266618909
+Portugal,7,Portuguese Primeira Liga,Benfica,17,93.0906255699
+Portugal,7,Portuguese Primeira Liga,Porto,22,92.4316664323
+Türkiye,8,Turkish Super Lig,Galatasaray,46,89.8625552616
+Türkiye,8,Turkish Super Lig,Fenerbahçe,48,89.4759845859
+Denmark,9,Danish Superligaen,Midtjylland,82,87.1035297779
+Denmark,9,Danish Superligaen,København,120,85.5223547762
+Netherlands,10,Dutch Eredivisie,PSV,39,90.1661010834
+Poland,11,Polish Ekstraklasa,Lech Poznań,115,85.6745536447
+Czechia,12,Czech First League,Slavia Praha,41,90.0414657966
+Norway,13,Norwegian Eliteserien,Bodø / Glimt,36,90.6789369715
+Switzerland,16,Brack Super League,Lugano,138,85.0299269234

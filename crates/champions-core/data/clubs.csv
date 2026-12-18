@@ -1,0 +1,59 @@
+id,name,country,coefficient,attack,defence
+real-madrid,Real Madrid,Spain,214.5,93,90
+manchester-city,Manchester City,England,200.1,91,87
+bayern-munich,Bayern Munich,Germany,192.4,92,86
+psg,Paris Saint-Germain,France,186.9,91,85
+fc-barcelona,FC Barcelona,Spain,178.2,92,82
+liverpool,Liverpool,England,176.5,89,88
+arsenal,Arsenal,England,172.8,86,88
+dortmund,Borussia Dortmund,Germany,169.3,86,79
+inter,Inter,Italy,166.7,84,89
+atletico-madrid,Atlético Madrid,Spain,161.2,80,86
+benfica,Benfica,Portugal,154.8,82,80
+sporting-cp,Sporting CP,Portugal,149.6,83,78
+ajax,Ajax,Netherlands,144.3,80,75
+club-brugge,Club Brugge,Belgium,138.9,74,72
+celtic,Celtic,Scotland,133.5,78,70
+galatasaray,Galatasaray,Turkey,128.1,80,68
+fenerbahce,Fenerbahçe,Turkey,122.7,79,66
+shakhtar-donetsk,Shakhtar Donetsk,Ukraine,117.4,76,62
+rb-salzburg,RB Salzburg,Austria,112.0,79,60
+as-monaco,AS Monaco,France,106.6,78,58
+lille,Lille,France,101.2,72,76
+juventus,Juventus,Italy,95.8,73,82
+napoli,Napoli,Italy,90.4,80,75
+roma,Roma,Italy,85.0,76,74
+atalanta,Atalanta,Italy,79.6,82,68
+fiorentina,Fiorentina,Italy,74.2,77,73
+bologna,Bologna,Italy,68.8,73,77
+leverkusen,Bayer Leverkusen,Germany,63.4,84,78
+rb-leipzig,RB Leipzig,Germany,58.0,81,75
+eintracht-frankfurt,Eintracht Frankfurt,Germany,52.6,79,64
+vfb-stuttgart,VfB Stuttgart,Germany,47.2,78,66
+gladbach,Borussia Mönchengladbach,Germany,41.8,72,62
+manchester-united,Manchester United,England,36.4,75,66
+newcastle-united,Newcastle United,England,31.0,77,74
+aston-villa,Aston Villa,England,25.6,76,72
+brighton,Brighton & Hove Albion,England,20.2,76,71
+real-sociedad,Real Sociedad,Spain,14.8,74,78
+villarreal,Villarreal,Spain,9.4,75,72
+real-betis,Real Betis,Spain,4.0,73,70
+fc-porto,FC Porto,Portugal,198.7,83,81
+olympiacos,Olympiacos,Greece,124.9,76,70
+feyenoord,Feyenoord,Netherlands,119.5,78,66
+young-boys,BSC Young Boys,Switzerland,114.1,74,64
+psv-eindhoven,PSV Eindhoven,Netherlands,92.0,78,70
+slavia-prague,Slavia Prague,Czechia,109.7,75,68
+fc-copenhagen,F.C. Copenhagen,Denmark,104.3,73,69
+torino,Torino,Italy,98.9,68,74
+west-ham,West Ham United,England,93.5,72,65
+crystal-palace,Crystal Palace,England,88.1,70,71
+lazio,Lazio,Italy,82.7,71,75
+marseille,Marseille,France,77.3,77,63
+lyon,Lyon,France,71.9,73,64
+sevilla,Sevilla,Spain,66.5,72,69
+gent,Gent,Belgium,61.1,70,64
+ferencvaros,Ferencváros,Hungary,55.7,69,62
+dynamo-kyiv,Dynamo Kyiv,Ukraine,50.3,71,60
+legia-warsaw,Legia Warsaw,Poland,44.9,68,61
+sturm-graz,Sturm Graz,Austria,39.6,70,63

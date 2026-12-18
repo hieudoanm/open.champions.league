@@ -1,0 +1,17 @@
+association,association_rank,league,club,club_rank,rating
+England,1,English Premier League,Arsenal,3,98.6518717471
+England,1,English Premier League,Manchester City,6,96.536854919
+England,1,English Premier League,Liverpool,8,94.9474148575
+England,1,English Premier League,Brighton & Hove Albion,9,94.60698243
+Spain,2,Spanish La Liga,Barcelona,1,100
+Spain,2,Spanish La Liga,Real Madrid,4,98.5719354095
+Spain,2,Spanish La Liga,Atlético de Madrid,12,93.4983761694
+Spain,2,Spanish La Liga,Villarreal,33,90.8241940072
+Germany,3,German Bundesliga,Bayern München,5,97.4962533277
+Germany,3,German Bundesliga,Borussia Dortmund,11,93.5235526836
+Germany,3,German Bundesliga,Bayer 04 Leverkusen,15,93.2140759495
+Italy,4,Italian Serie A,Internazionale,7,95.191704682
+Italy,4,Italian Serie A,Como,14,93.2605870271
+Italy,4,Italian Serie A,Roma,16,93.1535754411
+France,5,French Ligue 1,Paris Saint-Germain,2,98.7991724692
+France,5,French Ligue 1,Monaco,45,89.9024697773

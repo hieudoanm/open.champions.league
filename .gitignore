@@ -1,0 +1,25 @@
+target/
+node_modules/
+.turbo/
+pkg/
+
+# macOS
+.DS_Store
+
+# Landing build output
+packages/landing/out/
+packages/landing/.next/
+packages/landing/next-env.d.ts
+packages/landing/tsconfig.tsbuildinfo
+
+# Playwright
+packages/landing/test-results/
+packages/landing/playwright-report/
+
+# Local tournament state
+champions-league.json
+
+# Python (packages/data)
+.venv/
+__pycache__/
+*.pyc

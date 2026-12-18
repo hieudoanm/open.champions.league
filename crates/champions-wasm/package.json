@@ -1,0 +1,22 @@
+{
+  "name": "@champions/wasm",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Champions League Swiss simulator — wasm-bindgen bindings over champions-core",
+  "license": "MIT",
+  "main": "./pkg/champions_wasm.js",
+  "types": "./pkg/champions_wasm.d.ts",
+  "exports": {
+    ".": {
+      "types": "./pkg/champions_wasm.d.ts",
+      "import": "./pkg/champions_wasm.js"
+    }
+  },
+  "files": [
+    "pkg"
+  ],
+  "scripts": {
+    "build": "make -C ../.. wasm",
+    "typecheck": "echo 'no typecheck for wasm pkg' && exit 0"
+  }
+}

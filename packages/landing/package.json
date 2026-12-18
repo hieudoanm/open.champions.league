@@ -1,0 +1,46 @@
+{
+  "name": "@open.champions.league/landing",
+  "version": "0.0.1",
+  "private": true,
+  "description": "UEFA Champions League Swiss-system simulator — Next.js static site",
+  "license": "MIT",
+  "scripts": {
+    "dev": "pnpm run sync:wasm && pnpm run sync:data && next dev",
+    "build": "pnpm run sync:wasm && pnpm run sync:data && rimraf .next out && next build",
+    "sync:wasm": "node scripts/sync-wasm.mjs",
+    "sync:data": "node scripts/sync-data.mjs",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "e2e:screenshots": "node e2e/screenshots.mjs"
+  },
+  "dependencies": {
+    "@champions/wasm": "workspace:*",
+    "daisyui": "5.8.3",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-icons": "5.7.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "@tailwindcss/turbopack": "4.3.5",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "eslint": "10.17.0",
+    "eslint-config-next": "16.5.3",
+    "playwright": "1.66.0",
+    "rimraf": "6.1.5",
+    "tailwindcss": "4.3.5",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  },
+  "author": {
+    "name": "hieudoanm",
+    "email": "hieu.doan.professional@gmail.com",
+    "url": "https://hieudoanm.github.io"
+  }
+}

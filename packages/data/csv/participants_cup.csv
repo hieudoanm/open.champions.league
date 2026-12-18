@@ -1,0 +1,129 @@
+association,association_rank,league,club,club_rank,rating
+England,1,English Premier League,Arsenal,3,98.6518717471
+England,1,English Premier League,Manchester City,6,96.536854919
+England,1,English Premier League,Liverpool,8,94.9474148575
+England,1,English Premier League,Brighton & Hove Albion,9,94.60698243
+Spain,2,Spanish La Liga,Barcelona,1,100
+Spain,2,Spanish La Liga,Real Madrid,4,98.5719354095
+Spain,2,Spanish La Liga,Atlético de Madrid,12,93.4983761694
+Spain,2,Spanish La Liga,Villarreal,33,90.8241940072
+Germany,3,German Bundesliga,Bayern München,5,97.4962533277
+Germany,3,German Bundesliga,Borussia Dortmund,11,93.5235526836
+Germany,3,German Bundesliga,Bayer 04 Leverkusen,15,93.2140759495
+Germany,3,German Bundesliga,Freiburg,32,91.052389695
+Italy,4,Italian Serie A,Internazionale,7,95.191704682
+Italy,4,Italian Serie A,Como,14,93.2605870271
+Italy,4,Italian Serie A,Roma,16,93.1535754411
+France,5,French Ligue 1,Paris Saint-Germain,2,98.7991724692
+France,5,French Ligue 1,Monaco,45,89.9024697773
+France,5,French Ligue 1,Lens,52,88.9821869496
+Belgium,6,Belgian Jupiler Pro League,Union Saint-Gilloise,19,92.8618959674
+Belgium,6,Belgian Jupiler Pro League,Club Brugge,28,91.4012968936
+Belgium,6,Belgian Jupiler Pro League,Anderlecht,81,87.1266618909
+Portugal,7,Portuguese Primeira Liga,Benfica,17,93.0906255699
+Portugal,7,Portuguese Primeira Liga,Porto,22,92.4316664323
+Türkiye,8,Turkish Super Lig,Galatasaray,46,89.8625552616
+Türkiye,8,Turkish Super Lig,Fenerbahçe,48,89.4759845859
+Denmark,9,Danish Superligaen,Midtjylland,82,87.1035297779
+Denmark,9,Danish Superligaen,København,120,85.5223547762
+Netherlands,10,Dutch Eredivisie,PSV,39,90.1661010834
+Poland,11,Polish Ekstraklasa,Lech Poznań,115,85.6745536447
+Czechia,12,Czech First League,Slavia Praha,41,90.0414657966
+Norway,13,Norwegian Eliteserien,Bodø / Glimt,36,90.6789369715
+Switzerland,16,Brack Super League,Lugano,138,85.0299269234
+England,1,English Premier League,Aston Villa,10,93.5718070491
+England,1,English Premier League,Brentford,13,93.3924225732
+England,1,English Premier League,Chelsea,18,93.0049415613
+England,1,English Premier League,Bournemouth,20,92.7604656259
+England,1,English Premier League,Leeds United,21,92.6929599726
+England,1,English Premier League,Tottenham Hotspur,23,92.3749971743
+England,1,English Premier League,Newcastle United,24,92.0167651244
+Portugal,7,Portuguese Primeira Liga,Sporting CP,26,91.9167038805
+Italy,4,Italian Serie A,Milan,27,91.618598176
+England,1,English Premier League,Everton,29,91.2466212621
+Italy,4,Italian Serie A,Juventus,30,91.2291234783
+Italy,4,Italian Serie A,Lazio,31,91.2060262352
+England,1,English Premier League,Nottingham Forest,34,90.8189438855
+Spain,2,Spanish La Liga,Real Betis,35,90.7811427161
+England,1,English Premier League,Hull City,37,90.6281827167
+Germany,3,German Bundesliga,RB Leipzig,38,90.2868798935
+Italy,4,Italian Serie A,Napoli,40,90.1335424103
+England,1,English Premier League,Manchester United,42,89.9528872828
+England,1,English Premier League,Fulham,44,89.9052707741
+Spain,2,Spanish La Liga,Athletic Club,47,89.7638168573
+Italy,4,Italian Serie A,Atalanta,49,89.1348885558
+Germany,3,German Bundesliga,Stuttgart,50,89.0543360259
+Germany,3,German Bundesliga,Hoffenheim,53,88.9569693445
+France,5,French Ligue 1,Lille,54,88.788845984
+France,5,French Ligue 1,Olympique Marseille,56,88.5968923852
+Italy,4,Italian Serie A,Bologna,58,88.4644784899
+Norway,13,Norwegian Eliteserien,Viking,59,88.390912407
+Greece,17,Greek Super League,Olympiakos Piraeus,60,88.2392198102
+France,5,French Ligue 1,Olympique Lyonnais,61,88.1495314817
+England,1,English Premier League,Crystal Palace,62,88.1477797267
+England,1,English Premier League,Sunderland,63,87.9971245272
+France,5,French Ligue 1,Rennes,64,87.9704962173
+Spain,2,Spanish La Liga,Alavés,65,87.7742794619
+Germany,3,German Bundesliga,Eintracht Frankfurt,66,87.7227701808
+France,5,French Ligue 1,Paris FC,67,87.679669816
+England,1,English Premier League,Coventry City,68,87.6554912583
+Spain,2,Spanish La Liga,Sevilla,69,87.605731799
+Spain,2,Spanish La Liga,Valencia,70,87.5994241957
+Hungary,21,Hungarian Liga NB I,Ferencváros,72,87.4596018286
+England,1,English Premier League,Ipswich Town,73,87.4522425536
+Greece,17,Greek Super League,Panathinaikos,74,87.4459345874
+Greece,17,Greek Super League,AEK Athens,76,87.4010775087
+Türkiye,8,Turkish Super Lig,Beşiktaş,77,87.3909144719
+Germany,3,German Bundesliga,Augsburg,79,87.3390473352
+Spain,2,Spanish La Liga,Real Sociedad,80,87.160308241
+France,5,French Ligue 1,Toulouse,83,87.0187103056
+Netherlands,10,Dutch Eredivisie,Ajax,84,87.0053912991
+France,5,French Ligue 1,Lorient,85,86.8129592353
+Spain,15,Spanish Segunda Division,Castellón,86,86.7996391942
+Spain,2,Spanish La Liga,Celta de Vigo,88,86.7046443241
+Netherlands,10,Dutch Eredivisie,Twente,89,86.6320813664
+Spain,2,Spanish La Liga,Rayo Vallecano,90,86.6254208984
+Germany,3,German Bundesliga,Mainz 05,92,86.559165854
+Croatia,22,Croatia Prva HNL,Dinamo Zagreb,93,86.5051790318
+Italy,4,Italian Serie A,Frosinone,95,86.3835293463
+Russia,20,Russian Premier League,Zenit,96,86.3491719332
+France,5,French Ligue 1,Brest,98,86.2615234386
+Türkiye,8,Turkish Super Lig,Trabzonspor,99,86.1970122794
+Serbia,35,Serbian Super Liga,Crvena zvezda,100,86.1861433956
+Portugal,7,Portuguese Primeira Liga,Sporting Braga,101,86.0371299653
+Czechia,12,Czech First League,Viktoria Plzeň,103,86.0115338652
+Italy,4,Italian Serie A,Fiorentina,104,85.953678745
+Germany,3,German Bundesliga,Elversberg,105,85.9519255396
+Netherlands,10,Dutch Eredivisie,AZ,106,85.934393421
+Belgium,6,Belgian Jupiler Pro League,Genk,107,85.9112508445
+Germany,3,German Bundesliga,Werder Bremen,108,85.9000301278
+Spain,2,Spanish La Liga,Osasuna,110,85.804652092
+Austria,18,Austrian Bundesliga,LASK,111,85.8011454803
+Spain,2,Spanish La Liga,Deportivo de A Coruña,113,85.7685337658
+Spain,2,Spanish La Liga,Espanyol,114,85.693139534
+France,5,French Ligue 1,Strasbourg,117,85.5921429179
+England,14,English Football League - Championship,Middlesbrough,118,85.5795180659
+Belgium,6,Belgian Jupiler Pro League,Sint-Truiden,119,85.5300701401
+Belgium,6,Belgian Jupiler Pro League,Sporting Charleroi,122,85.4557211375
+Germany,3,German Bundesliga,Köln,123,85.4546690137
+Belgium,6,Belgian Jupiler Pro League,Gent,125,85.4083751471
+Austria,18,Austrian Bundesliga,Salzburg,126,85.370147015
+Italy,4,Italian Serie A,Torino,128,85.3021065637
+Spain,2,Spanish La Liga,Racing de Santander,129,85.2600187947
+France,5,French Ligue 1,Nice,130,85.2112662762
+Netherlands,10,Dutch Eredivisie,Feyenoord,131,85.2056544167
+Spain,2,Spanish La Liga,Elche,135,85.1358559003
+Italy,4,Italian Serie A,Genoa,140,84.9278521872
+Denmark,9,Danish Superligaen,Nordsjælland,142,84.8920724604
+England,14,English Football League - Championship,Wolverhampton Wanderers,143,84.84647013
+Spain,2,Spanish La Liga,Levante,146,84.7219365878
+Greece,17,Greek Super League,PAOK,151,84.6275677315
+Scotland,26,Scottish Premiership,Rangers,152,84.5886264156
+Austria,18,Austrian Bundesliga,Rapid,153,84.5030236153
+Norway,13,Norwegian Eliteserien,Rosenborg,156,84.4686413612
+Italy,4,Italian Serie A,Monza,157,84.4672379941
+Poland,11,Polish Ekstraklasa,Górnik Zabrze,158,84.4205756028
+Germany,19,German Bundesliga Zwei,Hertha BSC,160,84.3893499204
+Russia,20,Russian Premier League,Krasnodar,161,84.3753157823
+Cyprus,25,Cypriot Division 1,Omonia Nicosia,162,84.3725089455
+Ukraine,36,Ukraine Premier League,Shakhtar Donetsk,163,84.2861972153
